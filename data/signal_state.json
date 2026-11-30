@@ -3075,23 +3075,23 @@
    "auftraggeber_treffer": "Dataport AöR"
   },
   "office partner|S1|ba:officepartner": {
-   "signal_datum": "2026-09-27",
+   "signal_datum": "2026-10-04",
    "titel": "Assistent im Tender Management in Vollzeit oder Teilzeit ,Gescher,Münster"
   },
   "pan dacom networking|S1|ba:pandacomnetworkingag": {
-   "signal_datum": "2026-06-29",
+   "signal_datum": "2026-07-06",
    "titel": "Bid / Tender Manager"
   },
   "bfe studio und medien systeme|S1|ba:bfestudioundmediensystemegmbh": {
-   "signal_datum": "2026-07-12",
+   "signal_datum": "2026-07-19",
    "titel": "Projektkaufmann Angebotsmanagement"
   },
   "brodos|S1|ba:brodosag": {
-   "signal_datum": "2026-11-22",
+   "signal_datum": "2026-11-29",
    "titel": "Tender Manager"
   },
   "netgo|S1|ba:netgogroupgmbh": {
-   "signal_datum": "2026-11-04",
+   "signal_datum": "2026-11-11",
    "titel": "Bid Manager öffentliche Ausschreibungen IT"
   },
   "zehnbauer it|S4|684042-2026": {
@@ -13242,6 +13242,1205 @@
    "signal_datum": "2026-11-17",
    "titel": "2.2 Desktop-PC und Workstation",
    "auftraggeber_treffer": "Deutsche Bundesbank, Zentralbereich Beschaffungen"
+  },
+  "delta computer products|S2|816846-2026": {
+   "signal_datum": "2027-05-03",
+   "titel": "Lieferung, Installation und Inbetriebnahme von zwei KI-Servern",
+   "auftraggeber_treffer": "Deutsches Krebsforschungszentrum",
+   "rahmenvertrag": false
+  },
+  "zehnbauer it|S4|821224-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines Einsatzleitsystems",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "zehnbauer it|S4|824008-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines standardisierten...",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "wbs it service|S4|831483-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-30",
+   "titel": "Adobe Rahmenvereinbarung",
+   "auftraggeber_treffer": "Brandenburgischer IT-Dienstleister"
+  },
+  "wbs it service|S4|815043-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-24",
+   "titel": "Rahmenvertrag managed print services",
+   "auftraggeber_treffer": "Landeshauptstadt Düsseldorf, Der Oberbürgermeister, Amt für Recht..."
+  },
+  "vs vereinigte spezialmöbelfabriken|S4|825854-2026": {
+   "frist": "2026-12-16",
+   "signal_datum": "2026-11-27",
+   "titel": "Citrix Installation, Support und Betrieb Vertrag für den LWV Hessen",
+   "auftraggeber_treffer": "Landeswohlfahrtsverband Hessen - Zentrale Vergabestelle"
+  },
+  "trovent security|S4|817960-2026": {
+   "frist": "2026-12-23",
+   "signal_datum": "2026-11-25",
+   "titel": "Landkreis Nordsachsen",
+   "auftraggeber_treffer": "Landkreis Görlitz"
+  },
+  "tradex systems oü|S4|824943-2026": {
+   "frist": "2027-01-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige...",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium..."
+  },
+  "thinkred west|S4|822752-2026": {
+   "frist": "2027-01-13",
+   "signal_datum": "2026-11-26",
+   "titel": "MTCA.4 Digitizer + RTM",
+   "auftraggeber_treffer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH"
+  },
+  "thinkred west|S4|819595-2026": {
+   "signal_datum": "2026-11-25",
+   "titel": "Maintenance and extension of the existing distributed real-time digitizer framework for...",
+   "auftraggeber_treffer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH"
+  },
+  "thinkred|S4|826477-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-27",
+   "titel": "Erweiterung der Speicherkapazität zweier Dell Unity Systeme in einem synchron...",
+   "auftraggeber_treffer": "Landesbetrieb Daten und Information Rheinland-Pfalz (LDI)"
+  },
+  "thieme dokuform|S4|817960-2026": {
+   "frist": "2026-12-23",
+   "signal_datum": "2026-11-25",
+   "titel": "Landkreis Nordsachsen",
+   "auftraggeber_treffer": "Landkreis Nordsachsen"
+  },
+  "ta triumph adler|S4|828308-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-30",
+   "titel": "Beschallung und Beleuchtung für das Bardentreffen in Nürnberg für Jahre 2027 bis 2030",
+   "auftraggeber_treffer": "Stadt Nürnberg - Zentrale Dienste"
+  },
+  "ta triumph adler|S4|818001-2026": {
+   "frist": "2027-01-05",
+   "signal_datum": "2026-11-25",
+   "titel": "Leistungen in Betrieb, Support und Weiterentwicklung von Microsoft Teams Phone",
+   "auftraggeber_treffer": "Goethe-Institut e.V. - Zentrale"
+  },
+  "ta triumph adler|S4|820048-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "Erneuerung der Medientechnik bei der ILS Nürnberg im Rahmen des HWT10",
+   "auftraggeber_treffer": "Stadt Nürnberg - Zentrale Dienste"
+  },
+  "systema gesellschaft für angewandte datentechnik|S4|831483-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-30",
+   "titel": "Adobe Rahmenvereinbarung",
+   "auftraggeber_treffer": "Brandenburgischer IT-Dienstleister"
+  },
+  "sysgen|S4|830201-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-30",
+   "titel": "Lieferung von Omnissa Horizon Universal with VVF for VDI License Subscriptions",
+   "auftraggeber_treffer": "Universitätsklinikum Bonn AöR"
+  },
+  "sysgen|S4|824943-2026": {
+   "frist": "2027-01-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige...",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium..."
+  },
+  "swarco traffic systems|S4|829104-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "Beschaffung einer Softwareanwendung für Schulkindbetreuung und Schulverpflegung",
+   "auftraggeber_treffer": "Stadt Freiburg i. Br. - Vergabemanagement"
+  },
+  "swarco traffic systems|S4|815209-2026": {
+   "signal_datum": "2026-11-24",
+   "titel": "Unterstützungs- und Implementierungsleistungen zur Einführung von Employee Central",
+   "auftraggeber_treffer": "Die Autobahn GmbH des Bundes"
+  },
+  "spree systems|S4|817678-2026": {
+   "frist": "2026-11-30",
+   "signal_datum": "2026-11-25",
+   "titel": "Netzwerkmonitoring Lizenzen SolarWinds",
+   "auftraggeber_treffer": "Berliner Wasserbetriebe"
+  },
+  "spie information communication services|S4|828308-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-30",
+   "titel": "Beschallung und Beleuchtung für das Bardentreffen in Nürnberg für Jahre 2027 bis 2030",
+   "auftraggeber_treffer": "Stadt Nürnberg - Zentrale Dienste"
+  },
+  "spie information communication services|S4|822129-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-26",
+   "titel": "Ausschreibung einer Software zum workflowbasierten Forschungsmanagement",
+   "auftraggeber_treffer": "Otto-von-Guericke-Universität Magdeburg, Abt. Beschaffung, Zahlstelle..."
+  },
+  "spie information communication services|S4|817960-2026": {
+   "frist": "2026-12-23",
+   "signal_datum": "2026-11-25",
+   "titel": "Landkreis Nordsachsen",
+   "auftraggeber_treffer": "Landkreis Nordsachsen"
+  },
+  "sonah|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "softline|S4|814422-2026": {
+   "frist": "2026-12-14",
+   "signal_datum": "2026-11-24",
+   "titel": "Rahmenvertrag für Dienstleistungen und Plattformservices im Bereich Multicloud",
+   "auftraggeber_treffer": "Informationstechnikzentrum Bund (ITZBund)"
+  },
+  "sits|S4|827786-2026": {
+   "frist": "2027-01-21",
+   "signal_datum": "2026-11-27",
+   "titel": "Rahmenvertrag für Bereitstellung und Betrieb einer Veranstaltungssoftware",
+   "auftraggeber_treffer": "Deutscher Akademischer Austauschdienst e. V."
+  },
+  "sits|S4|814422-2026": {
+   "frist": "2026-12-14",
+   "signal_datum": "2026-11-24",
+   "titel": "Rahmenvertrag für Dienstleistungen und Plattformservices im Bereich Multicloud",
+   "auftraggeber_treffer": "Informationstechnikzentrum Bund (ITZBund)"
+  },
+  "shd system haus dresden|S4|831483-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-30",
+   "titel": "Adobe Rahmenvereinbarung",
+   "auftraggeber_treffer": "Brandenburgischer IT-Dienstleister"
+  },
+  "shd system haus dresden|S4|820312-2026": {
+   "signal_datum": "2026-11-25",
+   "titel": "Entsorgung Alt-Hardware",
+   "auftraggeber_treffer": "Hamburger Energienetze GmbH"
+  },
+  "seitenbau|S4|824943-2026": {
+   "frist": "2027-01-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige...",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium..."
+  },
+  "secusmart|S4|824943-2026": {
+   "frist": "2027-01-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige...",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium..."
+  },
+  "secunet security networks|S4|826054-2026": {
+   "frist": "2027-01-11",
+   "signal_datum": "2026-11-27",
+   "titel": "Erstellung einer Technischen Richtlinie für Betreiber öffentlicher Ladeinfrastruktur...",
+   "auftraggeber_treffer": "Bundesamt für Sicherheit in der Informationstechnik"
+  },
+  "secunet security networks|S4|823519-2026": {
+   "frist": "2027-01-12",
+   "signal_datum": "2026-11-26",
+   "titel": "P 1029 - SDN-Produktanalyse (SPA)",
+   "auftraggeber_treffer": "Bundesamt für Sicherheit in der Informationstechnik"
+  },
+  "secunet security networks|S4|819511-2026": {
+   "frist": "2026-12-17",
+   "signal_datum": "2026-11-25",
+   "titel": "Managed Service E-AKTE 2027",
+   "auftraggeber_treffer": "Bundesagentur für Arbeit (BA), vertreten durch den Vorstand, hier..."
+  },
+  "schenker technologies|S4|829445-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "Bauprogrammmanagement (PPM-System als SaaS) für die Stadt Leipzig",
+   "auftraggeber_treffer": "Stadt Leipzig"
+  },
+  "schenker technologies|S4|831305-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "Erneuerung Gewerbefachverfahren",
+   "auftraggeber_treffer": "Stadt Leipzig"
+  },
+  "sandata edv systemhaus|S4|821846-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "1835-CS-Hosting SAP S/4HANA-Systeme",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "sandata edv systemhaus|S4|818962-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "1842 Druckerstraßen, Druckerklasse 1, Los 1",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "s e a datentechnik|S4|831285-2026": {
+   "frist": "2026-12-07",
+   "signal_datum": "2026-11-30",
+   "titel": "Livescanner",
+   "auftraggeber_treffer": "Präsidium Technik, Logistik, Service der Polizei Baden-Württemberg"
+  },
+  "rola security solutions|S4|831285-2026": {
+   "frist": "2026-12-07",
+   "signal_datum": "2026-11-30",
+   "titel": "Livescanner",
+   "auftraggeber_treffer": "Präsidium Technik, Logistik, Service der Polizei Baden-Württemberg"
+  },
+  "rola security solutions|S4|826229-2026": {
+   "frist": "2026-11-30",
+   "signal_datum": "2026-11-27",
+   "titel": "Backup_Software_2027_(Veeam)",
+   "auftraggeber_treffer": "Techniker Krankenkasse"
+  },
+  "rola security solutions|S4|826416-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-27",
+   "titel": "Aufbau Apache Kafka-Platform II",
+   "auftraggeber_treffer": "Techniker Krankenkasse"
+  },
+  "ratiodata|S4|826634-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-27",
+   "titel": "IT-Sicherheitsuntersuchungen",
+   "auftraggeber_treffer": "Deutsche Bundesbank, Zentralbereich Beschaffungen"
+  },
+  "ralf ibe datentechnik e k|S4|817678-2026": {
+   "frist": "2026-11-30",
+   "signal_datum": "2026-11-25",
+   "titel": "Netzwerkmonitoring Lizenzen SolarWinds",
+   "auftraggeber_treffer": "Berliner Wasserbetriebe"
+  },
+  "raid media systems|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "raid media systems|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "raid media systems|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "public edge|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "prowise|S4|829458-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-30",
+   "titel": "10034893-Development and Implementation of a Website and integrated Content Management...",
+   "auftraggeber_treffer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH"
+  },
+  "prowise|S4|821224-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines Einsatzleitsystems",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "prowise|S4|821251-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-26",
+   "titel": "10035410-BPRA Zanzibar Business Registration System",
+   "auftraggeber_treffer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH"
+  },
+  "prosoft krippner|S4|817960-2026": {
+   "frist": "2026-12-23",
+   "signal_datum": "2026-11-25",
+   "titel": "Landkreis Nordsachsen",
+   "auftraggeber_treffer": "Landkreis Nordsachsen"
+  },
+  "primeline solutions|S4|829104-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "Beschaffung einer Softwareanwendung für Schulkindbetreuung und Schulverpflegung",
+   "auftraggeber_treffer": "Stadt Freiburg i. Br. - Vergabemanagement"
+  },
+  "primeline solutions|S4|830694-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-30",
+   "titel": "RAD Server",
+   "auftraggeber_treffer": "Universitätsmedizin Greifswald KöR"
+  },
+  "philips|S4|824643-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-27",
+   "titel": "VMware Servervirtualisierung",
+   "auftraggeber_treffer": "München Klinik gGmbH"
+  },
+  "pan dacom networking|S4|822752-2026": {
+   "frist": "2027-01-13",
+   "signal_datum": "2026-11-26",
+   "titel": "MTCA.4 Digitizer + RTM",
+   "auftraggeber_treffer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH"
+  },
+  "pan dacom networking|S4|819595-2026": {
+   "signal_datum": "2026-11-25",
+   "titel": "Maintenance and extension of the existing distributed real-time digitizer framework for...",
+   "auftraggeber_treffer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH"
+  },
+  "ostertag detewe|S4|815043-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-24",
+   "titel": "Rahmenvertrag managed print services",
+   "auftraggeber_treffer": "Landeshauptstadt Düsseldorf, Der Oberbürgermeister, Amt für Recht..."
+  },
+  "office partner|S4|821846-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "1835-CS-Hosting SAP S/4HANA-Systeme",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "office partner|S4|817678-2026": {
+   "frist": "2026-11-30",
+   "signal_datum": "2026-11-25",
+   "titel": "Netzwerkmonitoring Lizenzen SolarWinds",
+   "auftraggeber_treffer": "Berliner Wasserbetriebe"
+  },
+  "office partner|S4|818962-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "1842 Druckerstraßen, Druckerklasse 1, Los 1",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "oediv secusys|S4|818001-2026": {
+   "frist": "2027-01-05",
+   "signal_datum": "2026-11-25",
+   "titel": "Leistungen in Betrieb, Support und Weiterentwicklung von Microsoft Teams Phone",
+   "auftraggeber_treffer": "Goethe-Institut e.V. - Zentrale"
+  },
+  "new work|S4|829445-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "Bauprogrammmanagement (PPM-System als SaaS) für die Stadt Leipzig",
+   "auftraggeber_treffer": "Stadt Leipzig"
+  },
+  "new work|S4|831305-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "Erneuerung Gewerbefachverfahren",
+   "auftraggeber_treffer": "Stadt Leipzig"
+  },
+  "netgo ost|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "netgo ost|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "netgo ost|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "netgo|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "netdescribe|S4|825267-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "Entwicklung der BayernAtlas Freizeit-App",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "netdescribe|S4|815225-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-24",
+   "titel": "Blockchainanalysetool (TRM)",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "nachrichtentechnik bielefeld|S4|821224-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines Einsatzleitsystems",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "nachrichtentechnik bielefeld|S4|824008-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines standardisierten...",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "mup bürohandels|S4|821224-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines Einsatzleitsystems",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "mup bürohandels|S4|822752-2026": {
+   "frist": "2027-01-13",
+   "signal_datum": "2026-11-26",
+   "titel": "MTCA.4 Digitizer + RTM",
+   "auftraggeber_treffer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH"
+  },
+  "mup bürohandels|S4|824008-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines standardisierten...",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "mr datentechnik vertriebs und service|S4|819511-2026": {
+   "frist": "2026-12-17",
+   "signal_datum": "2026-11-25",
+   "titel": "Managed Service E-AKTE 2027",
+   "auftraggeber_treffer": "Bundesagentur für Arbeit (BA), vertreten durch den Vorstand, hier..."
+  },
+  "mettenmeier|S4|825267-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "Entwicklung der BayernAtlas Freizeit-App",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "mettenmeier|S4|815225-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-24",
+   "titel": "Blockchainanalysetool (TRM)",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "mentiq|S4|825854-2026": {
+   "frist": "2026-12-16",
+   "signal_datum": "2026-11-27",
+   "titel": "Citrix Installation, Support und Betrieb Vertrag für den LWV Hessen",
+   "auftraggeber_treffer": "Landeswohlfahrtsverband Hessen - Zentrale Vergabestelle"
+  },
+  "megware computer vertrieb und service|S4|822752-2026": {
+   "frist": "2027-01-13",
+   "signal_datum": "2026-11-26",
+   "titel": "MTCA.4 Digitizer + RTM",
+   "auftraggeber_treffer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH"
+  },
+  "megware computer vertrieb und service|S4|819595-2026": {
+   "signal_datum": "2026-11-25",
+   "titel": "Maintenance and extension of the existing distributed real-time digitizer framework for...",
+   "auftraggeber_treffer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH"
+  },
+  "medialine eurotrade|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "medialine eurotrade|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "medialine eurotrade|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "mediainterface|S4|819511-2026": {
+   "frist": "2026-12-17",
+   "signal_datum": "2026-11-25",
+   "titel": "Managed Service E-AKTE 2027",
+   "auftraggeber_treffer": "Bundesagentur für Arbeit (BA), vertreten durch den Vorstand, hier..."
+  },
+  "meddv|S4|817960-2026": {
+   "frist": "2026-12-23",
+   "signal_datum": "2026-11-25",
+   "titel": "Landkreis Nordsachsen",
+   "auftraggeber_treffer": "Landkreis Görlitz"
+  },
+  "lynx media systems|S4|829104-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "Beschaffung einer Softwareanwendung für Schulkindbetreuung und Schulverpflegung",
+   "auftraggeber_treffer": "Stadt Freiburg i. Br. - Vergabemanagement"
+  },
+  "lur sl|S4|829458-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-30",
+   "titel": "10034893-Development and Implementation of a Website and integrated Content Management...",
+   "auftraggeber_treffer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH"
+  },
+  "lur sl|S4|821224-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines Einsatzleitsystems",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "lur sl|S4|821251-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-26",
+   "titel": "10035410-BPRA Zanzibar Business Registration System",
+   "auftraggeber_treffer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH"
+  },
+  "kupper it|S4|817960-2026": {
+   "frist": "2026-12-23",
+   "signal_datum": "2026-11-25",
+   "titel": "Landkreis Nordsachsen",
+   "auftraggeber_treffer": "Landkreis Görlitz"
+  },
+  "kramer crew|S4|828308-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-30",
+   "titel": "Beschallung und Beleuchtung für das Bardentreffen in Nürnberg für Jahre 2027 bis 2030",
+   "auftraggeber_treffer": "Stadt Nürnberg - Zentrale Dienste"
+  },
+  "kramer crew|S4|820048-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "Erneuerung der Medientechnik bei der ILS Nürnberg im Rahmen des HWT10",
+   "auftraggeber_treffer": "Stadt Nürnberg - Zentrale Dienste"
+  },
+  "keysight technologies|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "keysight technologies|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "keysight technologies|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "itwatch|S4|831285-2026": {
+   "frist": "2026-12-07",
+   "signal_datum": "2026-11-30",
+   "titel": "Livescanner",
+   "auftraggeber_treffer": "Präsidium Technik, Logistik, Service der Polizei Baden-Württemberg"
+  },
+  "itmediaconsult|S4|825267-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "Entwicklung der BayernAtlas Freizeit-App",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "itmediaconsult|S4|821224-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines Einsatzleitsystems",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "itmediaconsult|S4|822518-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-26",
+   "titel": "SIS - Schweriner IT- und Servicegesellschaft mbH - Beschaffung von Lizenzen...",
+   "auftraggeber_treffer": "SIS - Schweriner IT- und Servicegesellschaft mbH"
+  },
+  "itiso|S4|826357-2026": {
+   "frist": "2026-12-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Überlassung von Microsoft-Lizenzen an den Forschungsverbund Berlin e.V....",
+   "auftraggeber_treffer": "Forschungsverbund Berlin e.V."
+  },
+  "it haus|S4|828308-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-30",
+   "titel": "Beschallung und Beleuchtung für das Bardentreffen in Nürnberg für Jahre 2027 bis 2030",
+   "auftraggeber_treffer": "Stadt Nürnberg - Zentrale Dienste"
+  },
+  "it haus|S4|820048-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "Erneuerung der Medientechnik bei der ILS Nürnberg im Rahmen des HWT10",
+   "auftraggeber_treffer": "Stadt Nürnberg - Zentrale Dienste"
+  },
+  "isec7|S4|819580-2026": {
+   "frist": "2027-01-05",
+   "signal_datum": "2026-11-25",
+   "titel": "Abschluss von Rahmenvereinbarungen über die Lieferung von einer schlüsselfertigen...",
+   "auftraggeber_treffer": "Landesamt für Zentrale Polizeiliche Dienste Nordrhein-Westfalen"
+  },
+  "is4it|S4|824643-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-27",
+   "titel": "VMware Servervirtualisierung",
+   "auftraggeber_treffer": "München Klinik gGmbH"
+  },
+  "interface systems|S4|831483-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-30",
+   "titel": "Adobe Rahmenvereinbarung",
+   "auftraggeber_treffer": "Brandenburgischer IT-Dienstleister"
+  },
+  "interface systems|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "interface systems|S4|820490-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-26",
+   "titel": "ITDZ Berlin: OV RV Datenschleuse",
+   "auftraggeber_treffer": "IT-Dienstleistungszentrum Berlin (AöR)"
+  },
+  "init|S4|825267-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "Entwicklung der BayernAtlas Freizeit-App",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "init|S4|815225-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-24",
+   "titel": "Blockchainanalysetool (TRM)",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "infodas gesellschaft für systementwicklung und informationsverarbeitung|S4|827786-2026": {
+   "frist": "2027-01-21",
+   "signal_datum": "2026-11-27",
+   "titel": "Rahmenvertrag für Bereitstellung und Betrieb einer Veranstaltungssoftware",
+   "auftraggeber_treffer": "Deutscher Akademischer Austauschdienst e. V."
+  },
+  "infodas|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "infodas|S4|824943-2026": {
+   "frist": "2027-01-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige...",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium..."
+  },
+  "infodas|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "if tech|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "hugo hamann|S4|822518-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-26",
+   "titel": "SIS - Schweriner IT- und Servicegesellschaft mbH - Beschaffung von Lizenzen...",
+   "auftraggeber_treffer": "SIS - Schweriner IT- und Servicegesellschaft mbH"
+  },
+  "hiscout|S4|825267-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "Entwicklung der BayernAtlas Freizeit-App",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "hiscout|S4|826634-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-27",
+   "titel": "IT-Sicherheitsuntersuchungen",
+   "auftraggeber_treffer": "Deutsche Bundesbank, Zentralbereich Beschaffungen"
+  },
+  "hiscout|S4|820490-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-26",
+   "titel": "ITDZ Berlin: OV RV Datenschleuse",
+   "auftraggeber_treffer": "IT-Dienstleistungszentrum Berlin (AöR)"
+  },
+  "hansa computer|S4|817960-2026": {
+   "frist": "2026-12-23",
+   "signal_datum": "2026-11-25",
+   "titel": "Landkreis Nordsachsen",
+   "auftraggeber_treffer": "Landkreis Nordsachsen"
+  },
+  "h g hansen gieraths edv vetriebsgesellschaft|S4|826229-2026": {
+   "frist": "2026-11-30",
+   "signal_datum": "2026-11-27",
+   "titel": "Backup_Software_2027_(Veeam)",
+   "auftraggeber_treffer": "Techniker Krankenkasse"
+  },
+  "h g hansen gieraths edv vetriebsgesellschaft|S4|826416-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-27",
+   "titel": "Aufbau Apache Kafka-Platform II",
+   "auftraggeber_treffer": "Techniker Krankenkasse"
+  },
+  "greenbone|S4|824943-2026": {
+   "frist": "2027-01-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige...",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium..."
+  },
+  "greenbone|S4|821846-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "1835-CS-Hosting SAP S/4HANA-Systeme",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "greenbone|S4|818962-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "1842 Druckerstraßen, Druckerklasse 1, Los 1",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "get it|S4|821224-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines Einsatzleitsystems",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "get it|S4|824008-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines standardisierten...",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "first data|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "eurofunk kappacher|S4|828308-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-30",
+   "titel": "Beschallung und Beleuchtung für das Bardentreffen in Nürnberg für Jahre 2027 bis 2030",
+   "auftraggeber_treffer": "Stadt Nürnberg - Zentrale Dienste"
+  },
+  "eurofunk kappacher|S4|820048-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "Erneuerung der Medientechnik bei der ILS Nürnberg im Rahmen des HWT10",
+   "auftraggeber_treffer": "Stadt Nürnberg - Zentrale Dienste"
+  },
+  "esg elektroniksystem und logistik|S4|821846-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "1835-CS-Hosting SAP S/4HANA-Systeme",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "esg elektroniksystem und logistik|S4|818962-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "1842 Druckerstraßen, Druckerklasse 1, Los 1",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "eos electro optical systems|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "eos electro optical systems|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "eos electro optical systems|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "enthus|S4|825854-2026": {
+   "frist": "2026-12-16",
+   "signal_datum": "2026-11-27",
+   "titel": "Citrix Installation, Support und Betrieb Vertrag für den LWV Hessen",
+   "auftraggeber_treffer": "Landeswohlfahrtsverband Hessen - Zentrale Vergabestelle"
+  },
+  "enterprise communications services|S4|825267-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "Entwicklung der BayernAtlas Freizeit-App",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "enterprise communications services|S4|817960-2026": {
+   "frist": "2026-12-23",
+   "signal_datum": "2026-11-25",
+   "titel": "Landkreis Nordsachsen",
+   "auftraggeber_treffer": "Landkreis Nordsachsen"
+  },
+  "enterprise communications services|S4|815225-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-24",
+   "titel": "Blockchainanalysetool (TRM)",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "ecs enterprise communications services|S4|829458-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-30",
+   "titel": "10034893-Development and Implementation of a Website and integrated Content Management...",
+   "auftraggeber_treffer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH"
+  },
+  "ecs enterprise communications services|S4|821251-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-26",
+   "titel": "10035410-BPRA Zanzibar Business Registration System",
+   "auftraggeber_treffer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH"
+  },
+  "ecs enterprise communications services|S4|821272-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "10062652 - DSM-/ISM-Tool",
+   "auftraggeber_treffer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH"
+  },
+  "dxc technology|S4|815043-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-24",
+   "titel": "Rahmenvertrag managed print services",
+   "auftraggeber_treffer": "Landeshauptstadt Düsseldorf, Der Oberbürgermeister, Amt für Recht..."
+  },
+  "druckerfachmann de|S4|824943-2026": {
+   "frist": "2027-01-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige...",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium..."
+  },
+  "druckerfachmann de|S4|817487-2026": {
+   "frist": "2026-12-22",
+   "signal_datum": "2026-11-24",
+   "titel": "Beschaffung von KIM Mail Proxys und KIM Postfächern",
+   "auftraggeber_treffer": "Vivantes - Netzwerk für Gesundheit GmbH"
+  },
+  "docconsult|S4|824943-2026": {
+   "frist": "2027-01-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige...",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium..."
+  },
+  "docconsult|S4|821846-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "1835-CS-Hosting SAP S/4HANA-Systeme",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "docconsult|S4|818962-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "1842 Druckerstraßen, Druckerklasse 1, Los 1",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "dfc systems|S4|821846-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "1835-CS-Hosting SAP S/4HANA-Systeme",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "dfc systems|S4|818962-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "1842 Druckerstraßen, Druckerklasse 1, Los 1",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "delta computer products|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "delta computer products|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "delta computer products|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "dekom|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "dekom|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "dekom|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "dedalus healthcare bonn|S4|828649-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-30",
+   "titel": "VMware vSphere Foundation 8 Lizenzen",
+   "auftraggeber_treffer": "Städtisches Klinikum Karlsruhe gGmbH"
+  },
+  "dedalus healthcare bonn|S4|824937-2026": {
+   "frist": "2026-12-21",
+   "signal_datum": "2026-11-27",
+   "titel": "Miet- und Servicevertrag für die Ausstattung mit Druck- und Multifunktionsgeräten Worms",
+   "auftraggeber_treffer": "Klinikum Worms gGmbH"
+  },
+  "datagroup stuttgart|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "datagroup frankfurt|S4|829848-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-30",
+   "titel": "Telekommunikationsanlage",
+   "auftraggeber_treffer": "ALDB GmbH"
+  },
+  "datagroup frankfurt|S4|817320-2026": {
+   "signal_datum": "2026-11-24",
+   "titel": "Consent Management Platform (CMP) / SaaS",
+   "auftraggeber_treffer": "DB Systel GmbH (Bukr 2B, 44)"
+  },
+  "damovo|S4|815043-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-24",
+   "titel": "Rahmenvertrag managed print services",
+   "auftraggeber_treffer": "Landeshauptstadt Düsseldorf, Der Oberbürgermeister, Amt für Recht..."
+  },
+  "dacoso|S4|826634-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-27",
+   "titel": "IT-Sicherheitsuntersuchungen",
+   "auftraggeber_treffer": "Deutsche Bundesbank, Zentralbereich Beschaffungen"
+  },
+  "dacoso|S4|817678-2026": {
+   "frist": "2026-11-30",
+   "signal_datum": "2026-11-25",
+   "titel": "Netzwerkmonitoring Lizenzen SolarWinds",
+   "auftraggeber_treffer": "Berliner Wasserbetriebe"
+  },
+  "cyprotect|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "cyprotect|S4|821846-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "1835-CS-Hosting SAP S/4HANA-Systeme",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "cyprotect|S4|818962-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "1842 Druckerstraßen, Druckerklasse 1, Los 1",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "cosylab|S4|822752-2026": {
+   "frist": "2027-01-13",
+   "signal_datum": "2026-11-26",
+   "titel": "MTCA.4 Digitizer + RTM",
+   "auftraggeber_treffer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH"
+  },
+  "cosylab|S4|819595-2026": {
+   "signal_datum": "2026-11-25",
+   "titel": "Maintenance and extension of the existing distributed real-time digitizer framework for...",
+   "auftraggeber_treffer": "FAIR - Facility for Antiproton and Ion Research in Europe GmbH"
+  },
+  "converge technology solutions|S4|826477-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-27",
+   "titel": "Erweiterung der Speicherkapazität zweier Dell Unity Systeme in einem synchron...",
+   "auftraggeber_treffer": "Landesbetrieb Daten und Information Rheinland-Pfalz (LDI)"
+  },
+  "converge technology solutions|S4|821224-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines Einsatzleitsystems",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "converge technology solutions|S4|822518-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-26",
+   "titel": "SIS - Schweriner IT- und Servicegesellschaft mbH - Beschaffung von Lizenzen...",
+   "auftraggeber_treffer": "SIS - Schweriner IT- und Servicegesellschaft mbH"
+  },
+  "comparex|S4|814422-2026": {
+   "frist": "2026-12-14",
+   "signal_datum": "2026-11-24",
+   "titel": "Rahmenvertrag für Dienstleistungen und Plattformservices im Bereich Multicloud",
+   "auftraggeber_treffer": "Informationstechnikzentrum Bund (ITZBund)"
+  },
+  "colt technology services|S4|827397-2026": {
+   "frist": "2026-12-03",
+   "signal_datum": "2026-11-27",
+   "titel": "Helpdesk-Service",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch die Bundesministerin..."
+  },
+  "colt technology services|S4|820490-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-26",
+   "titel": "ITDZ Berlin: OV RV Datenschleuse",
+   "auftraggeber_treffer": "IT-Dienstleistungszentrum Berlin (AöR)"
+  },
+  "colt technology services|S4|823228-2026": {
+   "frist": "2026-12-14",
+   "signal_datum": "2026-11-26",
+   "titel": "Umzug Rechenzentrum",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch die Bundesministerin..."
+  },
+  "circular informationssysteme|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "circular informationssysteme|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "circular informationssysteme|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "bürofachhandel datentechnik|S4|829445-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "Bauprogrammmanagement (PPM-System als SaaS) für die Stadt Leipzig",
+   "auftraggeber_treffer": "Stadt Leipzig"
+  },
+  "bürofachhandel datentechnik|S4|831305-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "Erneuerung Gewerbefachverfahren",
+   "auftraggeber_treffer": "Stadt Leipzig"
+  },
+  "bücker it security|S4|831551-2026": {
+   "frist": "2026-12-18",
+   "signal_datum": "2026-11-30",
+   "titel": "Offenes Verfahren zur Einführung eines cloudbasierten Mitarbeiterportals...",
+   "auftraggeber_treffer": "Stadt Ulm - Zentrale Vergabestelle Liefer- und Dienstleistungen"
+  },
+  "bundesdruckerei|S4|831285-2026": {
+   "frist": "2026-12-07",
+   "signal_datum": "2026-11-30",
+   "titel": "Livescanner",
+   "auftraggeber_treffer": "Präsidium Technik, Logistik, Service der Polizei Baden-Württemberg"
+  },
+  "bundesdruckerei|S4|824943-2026": {
+   "frist": "2027-01-07",
+   "signal_datum": "2026-11-27",
+   "titel": "Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige...",
+   "auftraggeber_treffer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium..."
+  },
+  "bsa systemhaus|S4|825267-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "Entwicklung der BayernAtlas Freizeit-App",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "bsa systemhaus|S4|815225-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-24",
+   "titel": "Blockchainanalysetool (TRM)",
+   "auftraggeber_treffer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern"
+  },
+  "brodos|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "brodos|S4|821846-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "1835-CS-Hosting SAP S/4HANA-Systeme",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "brodos|S4|818962-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-25",
+   "titel": "1842 Druckerstraßen, Druckerklasse 1, Los 1",
+   "auftraggeber_treffer": "BWI GmbH"
+  },
+  "bfe studio und medien systeme|S4|826477-2026": {
+   "frist": "2026-12-28",
+   "signal_datum": "2026-11-27",
+   "titel": "Erweiterung der Speicherkapazität zweier Dell Unity Systeme in einem synchron...",
+   "auftraggeber_treffer": "Landesbetrieb Daten und Information Rheinland-Pfalz (LDI)"
+  },
+  "bfe studio und medien systeme|S4|821297-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "GIS Geodatenservice und WebGIS",
+   "auftraggeber_treffer": "Fraport AG"
+  },
+  "axians networks solutions|S4|806316-2026": {
+   "signal_datum": "2026-11-19",
+   "titel": "uestra.de Vertragsausschreibung für Hosting, Support & Weiterentwicklung",
+   "auftraggeber_treffer": "ÜSTRA Hannoversche Verkehrsbetriebe Aktiengesellschaft"
+  },
+  "axians it security|S4|831287-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "KYC-Tool",
+   "auftraggeber_treffer": "Investitionsbank Berlin"
+  },
+  "avodaq|S4|831287-2026": {
+   "signal_datum": "2026-11-30",
+   "titel": "KYC-Tool",
+   "auftraggeber_treffer": "Investitionsbank Berlin"
+  },
+  "avodaq|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "amber ai data science solutions|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "amber ai data science solutions|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "amber ai data science solutions|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "albacon systemhaus|S4|821224-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines Einsatzleitsystems",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "albacon systemhaus|S4|824008-2026": {
+   "signal_datum": "2026-11-26",
+   "titel": "Interessensbekundungsverfahren für die Beschaffung eines standardisierten...",
+   "auftraggeber_treffer": "Kreis Steinfurt"
+  },
+  "afb gemeinnützige|S4|819511-2026": {
+   "frist": "2026-12-17",
+   "signal_datum": "2026-11-25",
+   "titel": "Managed Service E-AKTE 2027",
+   "auftraggeber_treffer": "Bundesagentur für Arbeit (BA), vertreten durch den Vorstand, hier..."
+  },
+  "advanced unibyte|S4|824795-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party PCIe IP - PR1300395-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "advanced unibyte|S4|825191-2026": {
+   "signal_datum": "2026-11-27",
+   "titel": "3rd party eFPGA IP - PR1225228-2440-P",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "advanced unibyte|S4|826131-2026": {
+   "frist": "2026-12-04",
+   "signal_datum": "2026-11-27",
+   "titel": "Lernplattform ILIAS - PR1272158-9753-I",
+   "auftraggeber_treffer": "Fraunhofer-Gesellschaft - Einkauf B12"
+  },
+  "aagon|S4|826025-2026": {
+   "frist": "2026-12-03",
+   "signal_datum": "2026-11-27",
+   "titel": "Ressourcenstudie: Entwicklung eines Analysewerkzeugs zur Bewertung von Power-to-X...",
+   "auftraggeber_treffer": "Zukunft - Umwelt - Gesellschaft gGmbH"
+  },
+  "aagon|S4|819424-2026": {
+   "frist": "2026-12-17",
+   "signal_datum": "2026-11-25",
+   "titel": "RV Webdienstleistungen",
+   "auftraggeber_treffer": "Zukunft - Umwelt - Gesellschaft gGmbH"
+  },
+  "4voice|S4|824643-2026": {
+   "frist": "2026-12-02",
+   "signal_datum": "2026-11-27",
+   "titel": "VMware Servervirtualisierung",
+   "auftraggeber_treffer": "München Klinik gGmbH"
+  },
+  "4voice|S4|817636-2026": {
+   "signal_datum": "2026-11-25",
+   "titel": "BG Klinikum Hamburg - Neubau Bergedorf - Allianzpartner 7 - BEWEGER | Logistik...",
+   "auftraggeber_treffer": "BG Klinikum Hamburg gGmbH"
+  },
+  "4voice|S4|817522-2026": {
+   "frist": "2026-12-11",
+   "signal_datum": "2026-11-24",
+   "titel": "KI-gestützte Lösung zur fallbezogenen Zusammenfassung",
+   "auftraggeber_treffer": "MD-IT GmbH"
+  },
+  "1 1 versatel|S4|825087-2026": {
+   "frist": "2026-12-08",
+   "signal_datum": "2026-11-27",
+   "titel": "Robuste, mobile Endgeräte 2027",
+   "auftraggeber_treffer": "Dataport AöR"
+  },
+  "1 1 versatel|S4|826634-2026": {
+   "frist": "2026-12-29",
+   "signal_datum": "2026-11-27",
+   "titel": "IT-Sicherheitsuntersuchungen",
+   "auftraggeber_treffer": "Deutsche Bundesbank, Zentralbereich Beschaffungen"
   }
  },
  "laeufe": [
@@ -13324,6 +14523,14 @@
    "geaendert": 5,
    "unveraendert": 265,
    "accounts": 204
+  },
+  {
+   "zeit": "2026-11-30T18:04:30",
+   "gefunden": 490,
+   "neu": 212,
+   "geaendert": 5,
+   "unveraendert": 273,
+   "accounts": 193
   }
  ]
 }
